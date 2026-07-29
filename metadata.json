@@ -1,0 +1,6 @@
+{
+  "name": "Character AI Chatbot",
+  "description": "An interactive chatbot platform similar to Character.AI, featuring custom-created characters, voice text-to-speech, and AI avatar generation powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
